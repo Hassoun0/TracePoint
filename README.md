@@ -36,6 +36,7 @@ All reads and writes go through `src/context/AppContext.jsx`. To add a real API 
 
 ## Screenshots
 <img width="1902" height="930" alt="image" src="https://github.com/user-attachments/assets/6e107c43-6df5-4b1d-94eb-562021f21456" />
+<img width="1168" height="920" alt="image" src="https://github.com/user-attachments/assets/46f8dcb7-babe-4910-bd2c-0e93c8df4e8e" />
 
 
 ## Deployment
