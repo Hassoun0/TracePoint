@@ -35,7 +35,8 @@ npm run preview  # preview the build
 All reads and writes go through `src/context/AppContext.jsx`. To add a real API later, replace its localStorage-backed state with API calls; pages need no changes.
 
 ## Screenshots
-_Add screenshots here._
+<img width="1902" height="930" alt="image" src="https://github.com/user-attachments/assets/6e107c43-6df5-4b1d-94eb-562021f21456" />
+
 
 ## Deployment
 Vercel: import the repository (framework preset Vite). `vercel.json` handles client-side routes.
