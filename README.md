@@ -42,3 +42,16 @@ All reads and writes go through `src/context/AppContext.jsx`. To add a real API 
 ## Deployment
 Vercel: import the repository (framework preset Vite). `vercel.json` handles client-side routes.
 Live link: _placeholder_
+
+
+## Suggested manual test checklist
+
+- [ ] Install dependencies and start the Vite development server.
+- [ ] Register a demo user, sign out, and sign in again.
+- [ ] Create, edit, search, filter, and delete an investigation.
+- [ ] Add targets of supported types and confirm the simulated findings are labeled as simulated.
+- [ ] Save a finding as evidence, edit its notes, filter the library, and delete a test record.
+- [ ] Open the relationship graph, change the investigation filter, select a node, and test zoom and drag controls.
+- [ ] Check timeline filters and generate, preview, and export a PDF report.
+- [ ] Change the theme and notification preferences, then refresh to verify local persistence.
+- [ ] Check responsive behavior at desktop and mobile widths.
