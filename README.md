@@ -1,0 +1,42 @@
+# TRACEPOINT: Digital Intelligence & OSINT Investigation Platform
+
+Phase 1 frontend for CSCI426: Advanced Web Programming. TRACEPOINT is an investigation management workspace: create cases, add targets, review **simulated** findings, collect evidence, explore relationships, follow a timeline and export reports.
+
+> All data is fictional demonstration data. No real OSINT searches are performed, and there is no backend or database in this phase.
+
+## Main features
+- Landing page with validated contact form
+- Simulated authentication (localStorage). Demo account: `demo@tracepoint.example` / `Demo1234`
+- Dashboard with stats, Recharts activity chart, recent items and quick actions
+- Investigations: search, filter, sort, create, edit, delete
+- Investigation details: add targets, simulated analysis, save findings as evidence
+- Evidence Library: search, filters, add, edit notes, delete, confidence indicators
+- Relationship Explorer (React Flow): drag, zoom, click for details
+- Timeline with investigation and activity filters
+- Reports: generate, preview, export PDF, delete
+- Settings: profile, dark/light theme, notification preferences
+- Responsive layout with collapsible sidebar and mobile drawer
+
+## Technologies
+React 19, Vite, Tailwind CSS 3, React Router DOM, Lucide React, Recharts, React Flow, jsPDF, localStorage.
+
+## Installation
+```bash
+npm install
+npm run dev      # development server
+npm run build    # production build
+npm run preview  # preview the build
+```
+
+## Project structure
+`src/pages` (screens), `src/components` (common, layout, dashboard, investigations, evidence), `src/context` (shared state), `src/data` (mock data), `src/utils` (formatting, simulated analysis, PDF), `src/hooks`.
+
+## Preparing for a backend
+All reads and writes go through `src/context/AppContext.jsx`. To add a real API later, replace its localStorage-backed state with API calls; pages need no changes.
+
+## Screenshots
+_Add screenshots here._
+
+## Deployment
+Vercel: import the repository (framework preset Vite). `vercel.json` handles client-side routes.
+Live link: _placeholder_
