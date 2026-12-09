@@ -55,3 +55,13 @@ Live link: _placeholder_
 - [ ] Check timeline filters and generate, preview, and export a PDF report.
 - [ ] Change the theme and notification preferences, then refresh to verify local persistence.
 - [ ] Check responsive behavior at desktop and mobile widths.
+
+### Investigation persistence after refresh
+
+**Passed on 2026-12-09** in Chrome using the local Vite development server at revision `56a3113`.
+
+1. Sign in with the demo account and open Investigations.
+2. Create an active Domain investigation with a distinctive name and description. Note the ID on its card.
+3. Refresh the Investigations page in the same tab and compare the card with the original.
+
+The test case `QA refresh check 2026-12-09` appeared exactly once after reload. Its ID (`INV-006`), name, description, type (`Domain`), and status (`Active`) all matched the values shown before reload.
